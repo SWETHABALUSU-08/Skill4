@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans 
+    http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student" class="com.student.xml.Student">
+        <constructor-arg value="101" type="int"/>
+        <constructor-arg value="John Doe" type="java.lang.String"/>
+        <constructor-arg value="Computer Science" type="java.lang.String"/>
+        <constructor-arg value="2024" type="java.lang.String"/>
+        <property name="course" value="Information Technology"/>
+        <property name="year" value="2025"/>
+    </bean>
+
+</beans>
